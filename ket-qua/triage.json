@@ -1,0 +1,202 @@
+[
+  {
+    "ep": "01-id-L1371-49",
+    "root_cause": "MDL",
+    "evidence": "Cyclist L1371 (cls=4, 9 frame f=42–50, dist 29.81 m, không có gap) được v1 (P1_20251) bám liên tục qua f=46–50 (15–43 điểm, IoU 0.68–0.98), nhưng v2 bỏ sót 4 frame f=45–48 (kể cả f=48 có 27 điểm ở 31.73 m) rồi cấp ID mới P20283 ở f=49 (16 điểm, IoU 0.831, score 0.586). Giả thuyết phụ LBL do nhãn L1371 có bước nhảy yaw 178.8° ở f=46 và f=48."
+  },
+  {
+    "ep": "01-size-L1111-2",
+    "root_cause": "LBL",
+    "evidence": "Xe con L1111 (cls=1, 5 frame f=0–4, không có gap) ở f=0 có kích thước chuẩn 4.19×1.85×1.60 m (97 điểm, khớp P20010 IoU 0.87), nhưng từ f=1–4 kích thước nhãn phình đột ngột lên 5.29–6.00×2.10–2.44×1.88–2.11 m (nhảy diện tích 4.71 m²). Trong khi đó cả v1 và v2 (P20010) đều giữ kích thước xe con ổn định 4.63×1.82 m ở f=2 và 4.42×1.80 m ở f=4 (IoU giảm còn 0.575)."
+  },
+  {
+    "ep": "03-id-L1125-13",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ L1125 (cls=5, 12 frame f=5–16, dist 31.81 m, không sát gap [5,21]) được v1 (P1_20043) bám ở 8/12 frame gồm f=5,6,8,10–13,16 (IoU 0.52–0.95), nhưng v2 bỏ sót 6 frame f=6–12 (kể cả f=10 có 32 điểm và f=12 có 27 điểm) rồi đổi ID P20042→P20060 ở f=13 (27 điểm, IoU 0.577, score 0.642)."
+  },
+  {
+    "ep": "03-size-L1363-50",
+    "root_cause": "MDL",
+    "evidence": "Xe tải/buýt L1363 (cls=3, 14 frame f=46–59, dist 29.55 m, trung vị 798.5 điểm và tới 4502 điểm ở f=54, không sát gap) có kích thước nhãn ổn định ~12.40×2.87×2.91 m. Bản v1 (P1_20245) dự đoán đúng chiều dài 11.99–12.66 m ở cả 9 frame (IoU 0.83–0.96), còn v2 (P20242) cắt cụt chiều dài còn 7.43–7.85 m khiến IoU tụt xuống 0.573 (score 0.918)."
+  },
+  {
+    "ep": "01-id-L1103-5",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ L1103 (cls=5, 8 frame f=0–7, không có gap) được v1 (P1_20030) bám liên tục cả 6 frame f=0–5 (IoU 0.60–0.69), trong khi v2 bỏ sót f=2–4 dù f=2 có 88 điểm ở 14.51 m và f=3 có 77 điểm ở 19.64 m, dẫn tới đổi ID P20036→P20056 ở f=5 (23 điểm, dist 41.6 m, IoU 0.643)."
+  },
+  {
+    "ep": "01-yaw-L1416-50",
+    "root_cause": "MDL",
+    "evidence": "Cyclist L1416 (cls=4, 6 frame f=50–55, dist 30.0 m, trung vị 35.5 điểm, min 31, không có gap) có hướng nhãn ổn định 262°–274° (tức ~-90°) và v1 (P1_20292) dự đoán đúng -85° đến -97°. Riêng v2 (P20291) lật ngược hướng ~180° sang +83° đến +95° trong 4 frame f=50–53 rồi tự quay lại -94° ở f=54 (IoU 0.67, score 0.714)."
+  },
+  {
+    "ep": "05-size-L1145-3",
+    "root_cause": "MDL",
+    "evidence": "Xe tải L1145 (cls=3, f=3, 32 điểm, dist 58.15 m) có kích thước nhãn 9.90×2.41×3.30 m. Bản v1 (P1_20046) dự đoán đúng 10.11×2.40×3.26 m (IoU 0.71) ngay tại f=3, còn v2 (P20046) cắt ngắn chiều dài xuống 6.26 m (IoU tụt còn 0.496, score 0.635), loại trừ giả thuyết phụ PRC dù f=3 nằm tại gap=3."
+  },
+  {
+    "ep": "05-size-L1110-0",
+    "root_cause": "MDL",
+    "evidence": "Xe tải L1110 (cls=3, f=0, 44 điểm, dist 47.39 m, không sát gap) có kích thước nhãn 6.97×2.58×2.53 m. Bản v1 (P1_20008) dự đoán chuẩn 7.14×2.63×2.71 m (IoU 0.81), trong khi v2 (P20008) co chiều dài xuống 4.43 m khiến IoU giảm còn 0.547 (score 0.714)."
+  },
+  {
+    "ep": "01-cls-L1116-0",
+    "root_cause": "LBL",
+    "evidence": "Nhãn L1116 (10 frame f=0–9, không có gap) có kích thước trung bình 4.20×1.82×1.53 m đúng chuẩn Car (cls=1) với trung vị 157 điểm LiDAR (min 44, dist 25.2 m), nhưng bị gán nhầm cls=2 ở cả 10 frame. Cả v1 và v2 (P20004) đều dự đoán nhất quán cls=1 (IoU 0.863, score 0.917)."
+  },
+  {
+    "ep": "01-id-L1339-43",
+    "root_cause": "LBL",
+    "evidence": "Tại f=39–43 (125–153 điểm, dist 35.93 m, không có gap), hai hộp nhãn L1339 (cls=2) và L1350 (cls=1) bị gán trùng lên cùng một xe đứng yên (tâm lệch chỉ 0.04–0.18 m, speed 0.23 m/s). Hai nhãn chồng lấn khác class làm P20223 (cls=2) và P20231 (cls=1) hoán đổi cặp khớp ở f=43–44 trên cả v1 và v2 (IoU 0.652, score 0.961)."
+  },
+  {
+    "ep": "05-cls-L1490-39",
+    "root_cause": "LBL",
+    "evidence": "Tại f=39–40 (439–505 điểm, dist 25.51 m, không sát gap [3,20,26,29,36]), nhãn L1490 (cls=2, 4.67×2.18×2.42 m, dài 2 frame) chồng lên L1471 (cls=1, tâm cách 0.04–0.09 m) sau khi L1471 nhảy 8.9 m từ (-5.53,-16.84) ở f=38 sang (-2.90,-25.26) ở f=39. Trùng 2 nhãn khác class khiến P20358 (cls=1) khớp nhầm vào L1490 ở f=39 (IoU 0.90, score 0.99) trên cả v1 và v2."
+  },
+  {
+    "ep": "03-cls-L1112-7",
+    "root_cause": "MDL",
+    "evidence": "Nhãn L1112 giữ ổn định cls=1 (4.31×1.82×1.94 m) suốt 19 frame f=0–18 với 1038 điểm LiDAR ở f=7 (dist 12.76 m, không sát gap f=5). Riêng ở f=7, detector sinh thêm hộp trùng P20045 (cls=2, score 0.934, IoU 0.931) ngay cạnh P20032 (cls=1, score 0.98) và chiếm mất cặp khớp tham lam (v1 cũng có P20046 tương tự)."
+  },
+  {
+    "ep": "01-id-P20260-56",
+    "root_cause": "LBL",
+    "evidence": "Trên cùng xe đứng yên tại (2.90,-34.02) (trung vị 107 điểm, dist 34.38 m, không có gap), hai nhãn L1385 (cls=1) và L1404 (cls=2) chồng cách nhau 0.05 m ở f=48–55; tới f=56, L1385 nhảy 3.2 m sang (-0.27,-33.22) còn L1434 nhảy 4.3 m đè lên (2.87,-34.00) cùng L1404. P20260 bám ổn định xe (IoU 0.793, score 0.922) nhưng ID nhãn khớp bị đổi L1385→L1404→L1434 trên cả v1 và v2."
+  },
+  {
+    "ep": "01-cls-L1350-40",
+    "root_cause": "LBL",
+    "evidence": "Cùng cặp nhãn trùng với 01-id-L1339-43: nhãn L1350 (cls=1, 4.39×2.01×1.99 m, dài 5 frame) nằm cách L1339 (cls=2) chỉ 0.04–0.18 m tại f=39–43 (56–126 điểm, dist 42.2 m, không có gap). Vì hai nhãn trùng một xe khác class, P20223 (cls=2) khớp vào L1350 (cls=1) ở f=40 và f=43 (IoU 0.834, score 0.914) ở cả v1 lẫn v2."
+  },
+  {
+    "ep": "04-size-L1416-58",
+    "root_cause": "MDL",
+    "evidence": "Xe tải L1416 (cls=3, 82–99 điểm, dist 62.88 m, xa gap [4,7]) được v1 (P20283) dự đoán đủ chiều dài 9.28 m ở f=58 và 7.75 m ở f=59 (IoU 0.89 và 0.82), nhưng v2 (P20276) co chiều dài còn 5.75 m và 4.81 m (IoU tụt còn 0.567, score 0.938). Giả thuyết phụ LBL: nhãn cũng đổi chiều dài 9.25→7.50 m và lật yaw 179.3° giữa f=58–59, cần kiểm thêm phân bố điểm LiDAR."
+  },
+  {
+    "ep": "01-yaw-L1401-55",
+    "root_cause": "MDL",
+    "evidence": "Cyclist L1401 (cls=4, 12 frame f=48–59, dist 40.87 m, trung vị 19 điểm, min 5, không có gap) có hướng nhãn ổn định quanh 257°–273° và v1 (P20282) dự đoán đúng -88.6°/-85.3°/-106.1° ở f=55, 56, 58; trong khi v2 (P20280) lật ngược ~180° thành +91.4°/+94.7°/+73.9° ở 3 frame này (IoU 0.705, score 0.609). Giả thuyết phụ SNS do điểm LiDAR thưa 16–27 điểm ở >40 m."
+  },
+  {
+    "ep": "01-cls-L1385-50",
+    "root_cause": "LBL",
+    "evidence": "Cùng cụm nhãn trùng với 01-id-P20260-56: nhãn L1385 (cls=1, 3.87×2.11×2.22 m) trùng tâm cách L1404 (cls=2) chỉ 0.05 m ở (2.90,-34.02) suốt f=48–55 (154–162 điểm, dist 34.12 m, không có gap). Hai nhãn khác class trên cùng xe khiến cả v1 và v2 luân phiên khớp hộp cls=2 (P20260) vào L1385 (IoU 0.804, score 0.925), trước khi L1385 nhảy 3.2 m ở f=56."
+  },
+  {
+    "ep": "03-id-L1112-5",
+    "root_cause": "PRC",
+    "evidence": "L1112 (cls=1, 19 frame f=0–18, dist 13.75 m, 139–1288 điểm) bị ngắt tracker P20011→P20032 đúng tại khoảng đứt dữ liệu gap=5 (near_gap=true, số điểm giảm đột ngột 522→139) giống hệt trên cả v1 và v2. Giả thuyết phụ MDL ở nửa sau episode (f=7–8): detector sinh thêm hộp trùng P20045 (IoU 0.93) ở f=7."
+  },
+  {
+    "ep": "05-size-L1415-29",
+    "root_cause": "MDL",
+    "evidence": "Xe tải L1415 (cls=3, f=29, 86 điểm, dist 44.91 m) có nhãn dài 10.03×2.57×3.18 m. Dù f=29 nằm tại gap=29 (near_gap=true), bản v1 (P1_20313) vẫn dự đoán đúng 10.31×2.43×2.98 m (IoU 0.84), còn v2 (P20312) cắt cụt chiều dài còn 6.39 m (IoU 0.558, score 0.949), khớp mẫu lỗi co chiều dài xe tải của v2."
+  },
+  {
+    "ep": "01-id-L1404-56",
+    "root_cause": "LBL",
+    "evidence": "Cùng cụm nhãn trùng với 01-id-P20260-56 và 01-cls-L1385-50: nhãn L1404 (cls=2) nằm chồng lên L1385 (cls=1) ở f=48–55 (157 điểm, dist 34.19 m), rồi từ f=56 bị L1434 (cls=1) nhảy 4.3 m từ (5.92,-37.07) đè lên cùng vị trí (2.87,-34.00). Vì vậy cả v1 lẫn v2 đổi ID khớp qua P20271→P20260→P20318 (IoU 0.883)."
+  },
+  {
+    "ep": "02-id-P20021-6",
+    "root_cause": "MDL",
+    "evidence": "Hai cyclist L1120 và L1139 chạy tách biệt (4–5 m) và đều có 37–50 điểm ở f=6 (dist 35.25 m, xa gap [28,49,52]). Bản v1 giữ sạch ID suốt f=4–11 (P1_20021 trên L1120, P1_20042 trên L1139, 0 IDSW), nhưng v2 hoán đổi ID giữa hai xe tại f=6 làm P20021 nhảy từ L1120 sang L1139 (IoU 0.675, score 0.74)."
+  },
+  {
+    "ep": "02-id-L1139-6",
+    "root_cause": "MDL",
+    "evidence": "Đối xứng với 02-id-P20021-6: trên track nhãn L1139 (cls=4, 8 frame f=4–11, 44 điểm ở f=6, dist 35.37 m, không sát gap), v1 bám xuyên suốt bằng P1_20042 (IoU 0.68–0.95), còn v2 bị hoán đổi P20042→P20021 tại f=6 (IoU 0.675, score 0.74)."
+  },
+  {
+    "ep": "05-id-L1423-33",
+    "root_cause": "LBL",
+    "evidence": "Nhãn L1423 (cls=1, 6 frame f=29–34, 38 điểm ở f=33, dist 53.93 m, xa gap [29,36]) di chuyển ở làn x=-6.5..-8.3 m từ f=29–32 rồi đột ngột nhảy ngang +3.8 m sang làn x=-4.50 m ở f=33–34. Hai track dự đoán của cả v1 và v2 bám đúng từng làn riêng biệt (P20309 ở x=-8.4 m, P20300 ở x=-4.8 m), nên đổi ID xảy ra do nhãn nhảy làn."
+  },
+  {
+    "ep": "01-id-L1214-23",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ L1214 (cls=5, 9 frame f=16–24, không có gap) được v1 (P1_20109) bám liên tục cả 8 frame f=16–23 (IoU 0.35–0.98). Ngược lại, v2 bỏ sót 6 frame liền f=17–22 ngay cả khi đối tượng ở gần 12.57–19.60 m với 59–129 điểm (f=19–21), rồi gán ID mới P20159 ở f=23 (17 điểm, dist 40.21 m, IoU 0.786)."
+  },
+  {
+    "ep": "03-fp-P20169-24",
+    "root_cause": "PRC",
+    "evidence": "Sau khoảng đứt gap=21 (dt=2000 ms) ở sequence_03, đoạn f=22–30 bị lệch 1 frame giữa nhãn và LiDAR (nhiều track có 18/24 đến 21/35 nhãn mất điểm về 0). P20169 (cls=5, f=24–27, 9–43 điểm, score 0.595) bám đúng người đi bộ có điểm LiDAR thật nhưng trễ 1 frame so với nhãn L1258 (tọa độ f=24..27 khớp L1258 ở f=23..26), giống hệt trên v1 và v2."
+  },
+  {
+    "ep": "05-miss-L1555-45",
+    "root_cause": "SNS",
+    "evidence": "Xe con L1555 (cls=1, 3 frame f=45–47, dist 51.5–56.9 m, trung vị 0 điểm LiDAR, không sát gap) nằm ở tầm xa và bị nhiều xe phía trước che khuất (L1515, L1530, L1542, L1545 ở cự ly 22–48 m; hình nón 30° chỉ còn 0–7 điểm BEV ở f=46–47), nên cả v1 và v2 đều bỏ sót. Giả thuyết phụ LBL do f=47 nhãn nhảy sang cls=2 (5.54×2.02 m) với 0 điểm."
+  },
+  {
+    "ep": "02-miss-L1215-13",
+    "root_cause": "SNS",
+    "evidence": "Xe con L1215 (cls=1, 5 frame f=13–17, không sát gap) ở tầm xa 44.96–69.15 m (trung vị 57.12 m), số điểm rất thưa/dao động (f=13 chỉ có 5 điểm, f=15 có 39 điểm ở 57.1 m, f=17 có 32 điểm ở 69.2 m). Cả v1 và v2 đều bỏ sót giống hệt nhau ở f=13, 15, 17 và chỉ khớp yếu ở f=14, 16 (score 0.58–0.59). Giả thuyết phụ MDL tại f=15 (39 điểm)."
+  },
+  {
+    "ep": "03-miss-L1183-17",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ L1183 (cls=5, 4 frame f=17–20, dist 10.39–23.84 m) có 50, 116, 157 và 184 điểm LiDAR và được v1 (P1_20082) phát hiện đủ cả 4 frame (IoU 0.60–0.93). Trong khi đó v2 bỏ sót toàn bộ 4 frame dù f=17–19 không sát gap=21 (chỉ f=20 sát gap), cho thấy hồi quy rõ của detector v2 trên người đi bộ."
+  },
+  {
+    "ep": "02-miss-L1319-39",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ L1319 (cls=5, 8 frame f=39–46, không sát gap [28,49,52]) tiến gần tới 9.67–23.87 m với 52, 164 và 196 điểm LiDAR ở f=41–43 và được v1 (P1_20211) phát hiện ở f=40–42 (IoU 0.65–0.84). Tuy nhiên v2 bỏ sót cả đoạn f=41–44 (164–196 điểm), chỉ bắt được mỗi f=40."
+  },
+  {
+    "ep": "05-miss-L1582-52",
+    "root_cause": "SNS",
+    "evidence": "Xe con L1582 (cls=1, 5 frame f=52–56, dist 23.69–27.31 m, không sát gap) có 0 điểm LiDAR trong hộp ở cả 5 frame với 53–158 điểm nằm phía trước trong góc nón 5° (cả v1 và v2 đều bỏ sót). Giả thuyết phụ LBL cần kiểm chứng bằng camera/BEV: kích thước nhãn giữ cứng 4.33×1.88×1.63 m, z=-0.87 và có 26 điểm lọt ra phía sau hộp ở f=54."
+  },
+  {
+    "ep": "03-miss-L1337-39",
+    "root_cause": "SNS",
+    "evidence": "Xe con L1337 (cls=1, 21 frame f=39–59, dist 32.67 m, không sát gap) bị 3–4 xe cùng làn che chắn trực diện phía trước (L1359 ở 6.8 m, L1262 ở 9.5 m, L1336 ở 18.7 m, độ lệch ngang 0.1–0.4 m) khiến hộp có 0 điểm ở f=39–50 và chỉ 4–15 điểm ở f=51, 53. Cả v1 và v2 đều bỏ sót đoạn 0–4 điểm và cùng phát hiện khi đạt 15–17 điểm ở f=52, 54–59."
+  },
+  {
+    "ep": "03-miss-L1248-21",
+    "root_cause": "PRC",
+    "evidence": "Người đi bộ L1248 (cls=5, f=21–23, near_gap=true ngay tại gap=21 dt=2000 ms) có 48 điểm ở f=21 (v1 P1_20175 khớp IoU 0.80, v2 bỏ sót MDL tại f=21), sau đó từ f=22–23 tụt về 0 điểm cùng đợt lệch 1 frame sau gap=21 của sequence_03 (21/35 nhãn ở f=22 và 18/24 nhãn ở f=23 có 0 điểm), làm cả v1 và v2 cùng bỏ sót."
+  },
+  {
+    "ep": "03-fp-P20187-25",
+    "root_cause": "PRC",
+    "evidence": "Nằm trong cùng đợt lệch khung sau gap=21 của sequence_03 (f=22–30): xe tải P20187 (cls=3, score 0.939) ở f=25–30 có tới 223, 4763 và 2882 điểm LiDAR ở f=28–30 (dist 9.28–9.55 m) chứng tỏ xe thật hiện diện trong LiDAR, nhưng nhãn L1297 bị lệch pha 1 frame (ở f=29, P20187 tại y=-6.7 m có 4763 điểm còn L1297 đã ở y=+6.8 m) trước khi tự khớp lại từ f=31 (giống hệt v1 và v2)."
+  },
+  {
+    "ep": "04-miss-L1240-21",
+    "root_cause": "SNS",
+    "evidence": "Xe con L1240 (cls=1, 11 frame f=16–26, không có gap, dt=1000 ms) được cả v1 và v2 bám tốt ở f=16–20 (tới 1761 điểm ở f=20, IoU 0.91) và f=25–26 (44 điểm, IoU 0.80). Riêng đoạn f=21–24 khi xe đi vào vùng phía sau (+y=3.7..39.8 m), toàn bộ góc nón 30° phía sau mất trắng điểm LiDAR (0 điểm BEV, 20–28 nhãn cùng vùng tụt về 0 điểm), gây mất dấu đồng loạt ở cả v1 và v2."
+  },
+  {
+    "ep": "02-fp-P20261-1",
+    "root_cause": "MDL",
+    "evidence": "Dự đoán P20261 (cls=5, f=1–3, dist 26.7–37.4 m, không sát gap) có 0 điểm LiDAR trong hộp (nhưng 9–10 điểm BEV xuyên qua phía sau và 0 có nhãn nào lân cận), điểm tin cậy thấp 0.34–0.48. Bản v1 không sinh hộp giả này, khẳng định đây là dương tính giả (hallucination) mới phát sinh ở v2."
+  },
+  {
+    "ep": "01-miss-L1386-45",
+    "root_cause": "SNS",
+    "evidence": "Xe con L1386 (cls=1, 15 frame f=45–59, không có gap) có 0 điểm LiDAR ở f=45–50 khi còn ở xa/bị che bởi xe cùng phía L1378 (d=6.5 m, 2601 điểm) tại 20.51–67.81 m (cả v1 và v2 đều bỏ sót). Ngay khi ra khỏi vùng che ở f=51 với 848–1565 điểm (13.28 m), cả v1 và v2 cùng bắt và bám liên tục tới f=59 (IoU 0.69–0.96)."
+  },
+  {
+    "ep": "03-miss-L1377-54",
+    "root_cause": "MDL",
+    "evidence": "Xe con L1377 (cls=1, 8 frame f=52–59, dist 36.77 m, không sát gap) có 45–49 điểm LiDAR ổn định suốt f=52–59 và được v1 (P1_20255) bám cả f=54 (IoU 0.82) và f=55 (IoU 0.54), chỉ sót f=56. Bản v2 bỏ sót liền 3 frame f=54–56 dù đủ 45–49 điểm, làm đứt track P20252→P20262 (giả thuyết phụ LBL tại f=55 do nhãn lật yaw 177° và lệch 1 m)."
+  },
+  {
+    "ep": "01-miss-L1174-7",
+    "root_cause": "SNS",
+    "evidence": "Xe con L1174 (cls=1, 5 frame f=7–11, dist 20.39–36.96 m, không có gap) có 0 điểm LiDAR trong hộp ở cả 5 frame, với 79–126 điểm ở vùng phía trước (bị che bởi L1113, L1166, L1184 ở 3.6–18.4 m) và 0 điểm BEV xuyên qua phía sau hộp, khiến cả v1 và v2 đều bỏ sót. Giả thuyết phụ LBL do kích thước nhãn giữ nguyên 4.52×1.83×1.65 m (có thể là nhãn suy diễn sau che khuất)."
+  },
+  {
+    "ep": "03-miss-L1126-5",
+    "root_cause": "MDL",
+    "evidence": "Người đi bộ L1126 (cls=5, 3 frame f=5–7, dist 33.8 m, có 23–33 điểm LiDAR) được bản v1 (P1_20042) phát hiện đủ cả 3 frame f=5, 6, 7 với IoU 0.72, 0.84 và 0.64. Dù f=5 nằm tại gap=5 (near_gap=true), v1 không bị ảnh hưởng trong khi v2 bỏ sót toàn bộ cả 3 frame, khẳng định hồi quy của v2."
+  },
+  {
+    "ep": "03-miss-L1258-22",
+    "root_cause": "PRC",
+    "evidence": "Người đi bộ L1258 (cls=5, f=21–26, near_gap=true ngay sau gap=21 dt=2000 ms) khớp tốt P20169 với 310 điểm ở f=21 (IoU 0.70), rồi sang f=22–26 tụt đột ngột về 0 điểm và vọt xa 24–69 m (lệch trước đúng 1 frame so với quỹ đạo có 9–43 điểm thật của P20169 ở f=24–27), cùng đợt lỗi lệch khung f=22–30 của sequence_03 trên cả v1 lẫn v2."
+  }
+]
