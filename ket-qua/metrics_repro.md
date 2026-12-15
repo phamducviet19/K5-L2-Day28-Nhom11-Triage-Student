@@ -49,3 +49,5 @@ Recall = TP / số hộp nhãn. Precision = TP / số hộp dự đoán. IDSW v�
 - Có xét class không: Không lọc theo class khi khớp mặc định (lệch class được tách thành loại lỗi `cls` riêng khi phân tích episode).
 - Cách gộp sequence: Cộng dồn `GT`, `Pred`, `TP`, `IDSW`, `Frag` trên cả 5 sequence (`6816` hộp nhãn), sau đó tính `Recall = TP / GT` và `Precision = TP / Pred`.
 - Nếu có số không khớp công bố: Không có chênh lệch — toàn bộ số liệu nhóm đo khớp 100% với số đội mô hình công bố.
+- Kiểm độ nhạy ngưỡng IoU (`--iou 0.5`): Recall gộp v1 = `82,1% (5598/6816)`, v2 = `78,6% (5359/6816)` (giảm `3,5` đpt); Precision v1 = `95,4% (5598/5869)`, v2 = `94,5% (5359/5673)`; IDSW v1 = `48`, v2 = `92` (tăng `44`). Kết luận v2 suy giảm so với v1 không nhạy với ngưỡng IoU.
+- Kiểm cách đếm IDSW liên tiếp (`--consecutive-idsw`, `IoU >= 0.3`): IDSW v1 = `27`, v2 = `51` (tăng `24`, `+88,9%`). Gần một nửa số IDSW ở cả hai bản xảy ra qua khoảng gián đoạn, nhưng ngay cả trên các frame liên tiếp v2 vẫn đổi ID gần gấp đôi v1.

@@ -28,14 +28,14 @@ Lát **`< 8` điểm LiDAR trong hộp** có recall rất thấp ở cả hai b�
 
 ## Recall có trọng số theo class (chuyển P4 đưa vào báo cáo)
 
-- **Lý do chọn trọng số:** Dùng trọng số đều `w = 0,2` (1/5) cho mỗi class (`1, 2, 3, 4, 5`) để tránh việc Class 1 (`4597/6816 ≈ 67,4%` tổng số hộp) che lấp mức suy giảm nghiêm trọng của Class 5 (`522/6816 ≈ 7,7%`).
+- **Lý do chọn trọng số theo hộp:** Đặt trọng số dương **`w = 2`** cho **Class 4 và Class 5** (nhóm đối tượng dễ tổn thương / ưu tiên an toàn cao, đồng thời tránh việc Class 1 chiếm `4597/6816 = 67,4%` tổng số hộp che lấp suy giảm nghiêm trọng của Class 5 chỉ chiếm `522/6816 = 7,7%`) và **`w = 1`** cho **Class 1, 2, 3**. Dùng cùng bộ trọng số và cách khớp `BEV IoU >= 0.3` cho cả v1 và v2.
 - **Kết quả theo từng class:**
-  - Class 1: v1 `82,8% (3808/4597)` | v2 `82,4% (3787/4597)`
-  - Class 2: v1 `91,0% (202/222)` | v2 `91,0% (202/222)`
-  - Class 3: v1 `80,6% (125/155)` | v2 `80,6% (125/155)`
-  - Class 4: v1 `83,9% (1107/1320)` | v2 `82,8% (1093/1320)`
-  - Class 5: v1 `84,5% (441/522)` | v2 `44,3% (231/522)`
-- **Recall có trọng số đều:**
-  - v1: `84,6%` (trung bình cộng 5 class)
-  - v2: `76,2%` (giảm **8,4 điểm phần trăm**, mạnh hơn mức giảm `3,6%` của recall thường `83,4% → 79,8%`).
-- **IDSW (báo riêng):** v1 `49`, v2 `94` (tăng `45` sự kiện).
+  - Class 1 (`w=1`): v1 `82,8% (3808/4597)` | v2 `82,4% (3787/4597)`
+  - Class 2 (`w=1`): v1 `91,0% (202/222)` | v2 `91,0% (202/222)`
+  - Class 3 (`w=1`): v1 `80,6% (125/155)` | v2 `80,6% (125/155)`
+  - Class 4 (`w=2`): v1 `83,9% (1107/1320)` | v2 `82,8% (1093/1320)`
+  - Class 5 (`w=2`): v1 `84,5% (441/522)` | v2 `44,3% (231/522)`
+- **Recall có trọng số theo hộp (`w=2` cho Class 4–5, `w=1` cho Class 1–3):**
+  - v1: **`83,5%` (`7231 / 8658`)**
+  - v2: **`78,1%` (`6762 / 8658`)** (giảm **`5,4` điểm phần trăm**, sâu hơn mức giảm `3,6` điểm phần trăm của recall thường `83,4% → 79,8%`; nếu tính trung bình cộng đều 5 class thì giảm `8,4` đpt từ `84,6% → 76,2%`).
+- **IDSW (báo riêng):** v1 `49`, v2 `94` (tăng `45` sự kiện, `+91,8%`).
