@@ -1,11 +1,15 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm
-- Mã nhóm dùng cho evalkit và giao diện
+- Tên nhóm: Nhóm 11
+- Mã nhóm dùng cho evalkit và giao diện: `NHOM11`
 
-| Họ và tên | MSSV | Vai trò | Phần việc |
-| --- | --- | --- | --- |
-| | | | |
+| Họ và tên | MSSV | GitHub | Vai trò | Phần việc |
+| --- | --- | --- | --- | --- |
+| Trương Thành Đức | 2A202603034 | `thanhduc270998` | P1 · Trưởng đánh giá | Dẫn T2–T3: chạy `evalkit`, giữ `ket-qua/metrics_repro.md`, `ket-qua/slices.md`, tính recall có trọng số theo class; T4: gán ep #1–8 & phản biện chéo ≥5 ep của P2; viết `report/team/2A202603034_TruongThanhDuc.md` |
+| Trần Trọng Hoàng Vũ | 2A202603261 | `hoangvu2004` | P2 · Trưởng phân loại | Dẫn T4: lấy `ket-qua/sample40.json`, chia mẫu, hợp nhất `ket-qua/triage.json` (đủ 40/40 có số), xử lý xung đột & nộp phút 90; T4: gán ep #9–16 & phản biện chéo ≥5 ep của P3; viết `report/team/2A202603261_TranTrongHoangVu.md` |
+| Nguyễn Thái Đức | 2A202603293 | `Theduckyman124` | P3 · Trưởng sửa nhãn | Dẫn T5: tổng hợp lỗi `LBL`, giữ `ket-qua/fixes.csv` (≤30 thao tác có bằng chứng LiDAR, kiểm thứ tự bảng từ trên xuống), viết mục căn cứ sửa nhãn; T4: gán ep #17–24 & phản biện chéo ≥5 ep của P4; viết `report/team/2A202603293_NguyenThaiDuc.md` |
+| Nguyễn Phương Nga | 2A202603335 | `Russia-phanng` | P4 · Trưởng báo cáo | Dẫn T6: giữ `report/team/group_report.md`, `ket-qua/decision.md`, `ket-qua/present.pdf` (5 slide, đúng rubric, không dán ảnh VinFast); T4: gán ep #25–32 & phản biện chéo ≥5 ep của P5; viết `report/team/2A202603335_NguyenPhuongNga.md` |
+| Phạm Đức Việt | 2A202603265 | `phamducviet19` | P5 · Điều phối | Dẫn T1 & cả buổi (chủ repo): giữ `TEAM.md`, cấp quyền đọc cho coach, giữ giờ & quy tắc bảo mật, kiểm `git diff --cached`, commit & push tag `fixes-d28` (110′) và `nop-d28` (135′); T4: gán ep #33–40 & phản biện chéo ≥5 ep của P1; viết `report/team/2A202603265_PhamDucViet.md` |
 
 | Mã | Vai trò | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |

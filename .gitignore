@@ -28,7 +28,7 @@ triage_data.js
 !/ket-qua/cvat_features.md
 __pycache__/
 .pytest_cache/
-.venv/
+venv/
 .DS_Store
 
 # Public PandaSet CVAT captures for the README (no VinFast data)
